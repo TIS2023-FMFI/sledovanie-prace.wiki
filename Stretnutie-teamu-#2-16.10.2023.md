@@ -15,7 +15,7 @@ Práca na stretnutí:
 
 
 Práca na budúce stretnutie:  
-*Riešenie návrhu  
-*Výroba skušobnej verzie aplikácie .jar  
-*Rozoberanie prípadných zmien požiadavok od zadávateľa  
-*Analýza na odpoveď firmy na mail ohľadom spustiteľnosti .jar na ich serveri    
+* Riešenie návrhu  
+* Výroba skušobnej verzie aplikácie .jar  
+* Rozoberanie prípadných zmien požiadavok od zadávateľa  
+* Analýza na odpoveď firmy na mail ohľadom spustiteľnosti .jar na ich serveri    
