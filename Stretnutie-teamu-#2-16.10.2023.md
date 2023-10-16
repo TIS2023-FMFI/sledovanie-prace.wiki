@@ -7,7 +7,7 @@ Práca na stretnutí:
 * Vyskúšanie príkladov vo Vaadine na ukážku -> Marek  
 * Dohodnutie na kostre katalógu požiadaviek  
 * Dohodnutie na obsahu katalógu požiadaviek  
-* Dohodnutie deadlinu katalógu požiadaviek (do 18.10.2023) aby sme mohli prebrať na stretnutí s p. p. Petrovičom.
+* Dohodnutie deadlinu katalógu požiadaviek (do 18.10.2023) aby sme mohli prebrať na stretnutí s p. p. Petrovičom a následne odoslať do firmy Boge p. Bášovi.  
 
 
 
