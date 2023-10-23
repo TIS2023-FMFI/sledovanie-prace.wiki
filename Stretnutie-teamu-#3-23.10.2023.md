@@ -20,6 +20,8 @@ Práca do budúceho stretnutia:
 * Dokončenie sample-u (Marek)  
 * Náčrt GUI (Teodor)  
 * Implementovanie exportu (Adam)  
+* Testovanie Componentov do VAADIN-u (Adam)
+* Kreslenie UML diagramov (Marek)  
 * Komunikácia so zadávateľom (Samuel)  
 
 Práca na budúcom stretnutí:
