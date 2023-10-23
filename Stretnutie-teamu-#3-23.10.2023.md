@@ -20,7 +20,7 @@ Práca do budúceho stretnutia:
 * Dokončenie sample-u (Marek)  
 * Náčrt GUI (Teodor)  
 * Implementovanie exportu (Adam)  
-* Komunikácia so zadávateľom
+* Komunikácia so zadávateľom (Samuel)  
 
 Práca na budúcom stretnutí:
 * Definitívne určenie databázy  
