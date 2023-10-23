@@ -1,7 +1,24 @@
 Prítomní účastníci: Všetci
 Dátum: 23.10.2023
 
-Práca na stretnutí:
+Spravená práca pred stretnutím:  
+* Prepracovanie katalógu požiadaviek do Word formy (Adam)  
+* Prepracovanie katalógu požiadaviek na základe pripomienok cvičiaceho (Adam, Teodor, Samuel)  
+* Vypracovanie sample Java GUI (Marek)  
 
-Práca na budúce stretnutie:
+To do na stretnutí:  
+* Skúmanie či Vaadin bude podporovať funkcie ktoré potrebujeme  
+* Dohadovanie sa ohľadom Návrhu  
 
+Práca na stretnutí:  
+* Nepotrebujeme Pro/Education verziu Vaadinu, všetko sa dá obísť pomocou komponentov  
+* Testovanie a úprava sample-u  
+* Komunikácia ohľadom podrobnej špecifikácie vonkajších interfejsov 
+* Komunikácia ohľadom dátového modelu perzistentných údajov - databáza PostgreSQL
+
+Práca do budúceho stretnutia:  
+
+Práca na budúcom stretnutí:
+* Definitívne určenie databázy  
+* Kreslenie UML diagramov  
+* Dizajnovanie GUI
