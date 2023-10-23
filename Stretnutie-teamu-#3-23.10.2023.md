@@ -1,4 +1,4 @@
-Prítomní účastníci: Všetci
+Prítomní účastníci: Všetci  
 Dátum: 23.10.2023
 
 Spravená práca pred stretnutím:  
