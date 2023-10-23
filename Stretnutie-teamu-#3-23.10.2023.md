@@ -1,5 +1,5 @@
 Prítomní účastníci: Všetci  
-Dátum: 23.10.2023
+Dátum: 23.10.2023  
 
 Spravená práca pred stretnutím:  
 * Prepracovanie katalógu požiadaviek do Word formy (Adam)  
@@ -17,8 +17,12 @@ Práca na stretnutí:
 * Komunikácia ohľadom dátového modelu perzistentných údajov - databáza PostgreSQL
 
 Práca do budúceho stretnutia:  
+* Dokončenie sample-u (Marek)  
+* Náčrt GUI (Teodor)  
+* Implementovanie exportu (Adam)  
+* Komunikácia so zadávateľom
 
 Práca na budúcom stretnutí:
 * Definitívne určenie databázy  
 * Kreslenie UML diagramov  
-* Dizajnovanie GUI
+* Doladenie GUI
