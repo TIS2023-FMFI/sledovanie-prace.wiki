@@ -23,6 +23,7 @@ Práca do budúceho stretnutia:
 * Testovanie Componentov do VAADIN-u (Adam)
 * Kreslenie UML diagramov (Marek)  
 * Komunikácia so zadávateľom (Samuel)  
+* Konzultácia ohľadom GUI so zadávateľom (Samuel)
 
 Práca na budúcom stretnutí:
 * Definitívne určenie databázy  
