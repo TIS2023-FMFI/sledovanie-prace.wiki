@@ -9,7 +9,8 @@ To do na stretnutí:
 * Dokončenie prepracovania katológu požiadaviek
 
 Práca na stretnutí:  
-* Dokončenie prepracovania katológu požiadaviek
+* Dokončenie prepracovania katológu požiadaviek  
+* Začatie práce na GUI
 
 Práca do budúceho stretnutia:  
 * Náčrt GUI (Teodor)  
