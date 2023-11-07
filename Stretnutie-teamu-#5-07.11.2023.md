@@ -15,8 +15,8 @@ Práca na stretnutí:
 Práca do budúceho stretnutia:  
 * Náčrt GUI Timeline a Calendar (Adam)  
 * Náčrt GUI Timer a Summary (Teodor)  
-* Náčrt GUI Export a LoginPage (Marek)  
-* Náčrt GUI Projects a Klienti (Samuel)    
+* Náčrt GUI Projects a LoginPage (Marek)  
+* Náčrt GUI Export a Klienti (Samuel)    
  
 Práca na budúcom stretnutí:
 * Konzultácia ohľadom GUI  
