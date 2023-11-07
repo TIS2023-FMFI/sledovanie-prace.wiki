@@ -13,13 +13,9 @@ Práca na stretnutí:
 * Začatie práce na GUI
 
 Práca do budúceho stretnutia:  
-* Náčrt GUI (Teodor)  
-* Implementovanie exportu (Adam)  
-* Testovanie Componentov do VAADIN-u (Adam)
-* Kreslenie UML diagramov (Marek)  
-* Komunikácia so zadávateľom (Samuel)  
-
+* Náčrt GUI rozdelený na 4 časti (všetci)    
+ 
 Práca na budúcom stretnutí:
 * Konzultácia ohľadom GUI  
-* Konzultácia ohľadom databázy  
+* Spájanie nakreslených GUI  
 * Konzultácia ohľadom UML diagramov   
