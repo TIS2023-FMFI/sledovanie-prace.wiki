@@ -14,5 +14,5 @@ Práca na stretnutí:
 Práca do budúceho stretnutia:  
 X   
  
-Práca na budúcom stretnutí:
+Práca na budúcom stretnutí:  
 X  
